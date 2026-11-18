@@ -1,0 +1,20 @@
+{
+  "format": "vpa-comms-channel",
+  "version": 1,
+  "name": "Product",
+  "kind": "channel",
+  "teams_link": "https://teams.microsoft.com/l/channel/19%3Aabc123%40thread.tacv2/Product?groupId=22222222-2222-4222-8222-222222222222&tenantId=x",
+  "timezone": "Europe/Paris",
+  "slots": [
+    { "label": "morning", "time": "09:30", "days": [0, 1, 2, 3, 4], "streams": ["kiro-crew"] }
+  ],
+  "blackouts": [
+    { "label": "weekend", "days": [5, 6], "from": "00:00", "to": "24:00" }
+  ],
+  "max_per_day": 2,
+  "max_per_week": 8,
+  "min_gap_hours": 3,
+  "streams": ["kiro-crew"],
+  "dry_run": true,
+  "active": true
+}

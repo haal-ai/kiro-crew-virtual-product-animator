@@ -1,0 +1,18 @@
+{
+  "format": "vpa-comms-channel",
+  "version": 1,
+  "name": "Innovations (placeholder)",
+  "kind": "channel",
+  "teams_link": "PLACEHOLDER-SET-ME",
+  "timezone": "Europe/Paris",
+  "slots": [
+    { "label": "afternoon", "time": "15:00", "days": [0, 1, 2, 3, 4], "streams": ["innovations"] }
+  ],
+  "blackouts": [],
+  "max_per_day": 1,
+  "max_per_week": 3,
+  "min_gap_hours": 6,
+  "streams": ["innovations"],
+  "dry_run": true,
+  "active": true
+}

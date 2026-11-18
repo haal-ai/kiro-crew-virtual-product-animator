@@ -1,0 +1,7 @@
+{
+  "format": "vpa-comms-plan",
+  "version": 1,
+  "topics_file": "topics.json",
+  "plans_dir": "plans",
+  "plans": ["plans/product.json", "plans/placeholder.json"]
+}

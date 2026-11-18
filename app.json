@@ -1,0 +1,48 @@
+{
+  "name": "virtual-product-animator",
+  "displayName": "Virtual Product Animator",
+  "version": "0.1.3",
+  "description": "Publish-only AI news for Microsoft Teams channels and chats: a content catalog (decks, Confluence pages, vendor blogs), a per-channel agenda with blackout windows and rhythm limits, human review of every message, and SharePoint publishing of decks (PPTX + HTML, video on demand). Built on the Virtual Support Engineer's Teams and SharePoint plumbing; it never reads channels.",
+  "author": "Kiro Crew Maintainers",
+  "tags": [
+    "teams",
+    "communication",
+    "animation",
+    "news",
+    "sharepoint"
+  ],
+  "permissions": {
+    "api": [
+      "/api/apps/virtual-product-animator",
+      "/api/apps/virtual-product-animator/*",
+      "/api/stt/transcribe",
+      "/api/optimizer/optimize"
+    ],
+    "network": true,
+    "storage": true,
+    "spawn": true
+  },
+  "agents": [
+    "agents/vpa-writer.json"
+  ],
+  "backend": {
+    "hooks": {
+      "routes": "backend.routes:register_routes",
+      "on_startup": "backend.hooks:on_startup",
+      "on_shutdown": "backend.hooks:on_shutdown"
+    }
+  },
+  "ui": {
+    "entry": "index.mjs",
+    "pages": [
+      {
+        "route": "/virtual-product-animator",
+        "label": "Product Animator",
+        "iconUrl": "icon.svg"
+      }
+    ]
+  },
+  "setup": {
+    "onInstall": "scripts/install.sh"
+  }
+}

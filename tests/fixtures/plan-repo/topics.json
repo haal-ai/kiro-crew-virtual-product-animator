@@ -1,0 +1,8 @@
+{
+  "format": "vpa-comms-topics",
+  "version": 1,
+  "topics": [
+    { "id": "kiro-crew",   "label": "Kiro Crew",   "color": "accent" },
+    { "id": "innovations", "label": "Innovations", "color": "info" }
+  ]
+}
